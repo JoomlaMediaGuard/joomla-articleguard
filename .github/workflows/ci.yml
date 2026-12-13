@@ -32,7 +32,6 @@ jobs:
       - name: Verify core extension files exist
         run: |
           test -f articleguard.xml
-          test -f articleguard.php
           test -f services/provider.php
           test -f src/Extension/Articleguard.php
           test -f update.xml
