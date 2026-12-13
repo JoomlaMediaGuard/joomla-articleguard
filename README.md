@@ -48,6 +48,14 @@ Open the **System - ArticleGuard** plugin settings to configure:
 
 ---
 
+## Screenshots
+
+### Plugin Configuration
+![Plugin Configuration](docs/images/administration.png)
+*Plugin configuration in the Administrator panel (Joomla backend).*
+
+---
+
 ## Repository Structure
 
 ```text
