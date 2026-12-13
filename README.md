@@ -1,6 +1,6 @@
 # System - ArticleGuard
 
-**ArticleGuard** is a lightweight, state-based system plugin for **Joomla 4, 5, and 6** that protects articles from unauthorized editing, saving, and publishing state changes across both the Backend and Frontend.
+**ArticleGuard** is a lightweight, state-based system plugin for **Joomla 5 and 6** that protects articles from unauthorized editing, saving, and publishing state changes across both the Backend and Frontend.
 
 Designed specifically for multi-author portals, editorial teams, and community-driven websites, ArticleGuard enforces strict editorial workflows—preventing accidental or unauthorized modifications once an article reaches a protected state (e.g., *Published* or *Archived*), while keeping privileged user groups completely unrestricted.
 
@@ -23,7 +23,7 @@ Designed specifically for multi-author portals, editorial teams, and community-d
 
 ## Requirements
 
-- **Joomla:** 4.x / 5.x / 6.x
+- **Joomla:** 5.x / 6.x
 - **PHP:** 8.1 or higher
 
 ---

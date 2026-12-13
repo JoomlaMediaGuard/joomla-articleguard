@@ -4,19 +4,18 @@
 	<author>Marek Gajdziński, Gemini AI</author>
 	<authorEmail>joomla.mediaguard@gmail.com</authorEmail>
 	<authorUrl>https://github.com/JoomlaMediaGuard/joomla-articleguard</authorUrl>
-	<creationDate>20-11-2026</creationDate>
+	<creationDate>2026-12-13</creationDate>
 	<copyright>(C) 2026 Marek Gajdziński</copyright>
 	<license>GNU General Public License version 2 or later</license>
-	<version>1.0.0</version>
+	<version>1.0.1</version>
 	<description>PLG_SYSTEM_ARTICLEGUARD_XML_DESCRIPTION</description>
 
 	<namespace path="src">JoomlaArticleGuard\Plugin\System\Articleguard</namespace>
 
 	<files>
-		<filename plugin="articleguard">articleguard.php</filename>
+		<folder plugin="articleguard">services</folder>
 		<folder>language</folder>
 		<folder>src</folder>
-		<folder>services</folder>
 	</files>
 
     <config>

@@ -1,5 +1,4 @@
 <?php
-
 /**
  * @package     Joomla.Plugin
  * @subpackage  System.Articleguard
@@ -18,21 +17,19 @@ use Joomla\DI\ServiceProviderInterface;
 use Joomla\Event\DispatcherInterface;
 use JoomlaArticleGuard\Plugin\System\Articleguard\Extension\Articleguard;
 
-return new class() implements ServiceProviderInterface
+return new class () implements ServiceProviderInterface
 {
-	public function register(Container $container)
+	public function register(Container $container): void
 	{
 		$container->set(
 			PluginInterface::class,
 			function (Container $container) {
 				$dispatcher = $container->get(DispatcherInterface::class);
+				$config     = (array) PluginHelper::getPlugin('system', 'articleguard');
 
-				$plugin = new Articleguard(
-					$dispatcher,
-					(array) PluginHelper::getPlugin('system', 'articleguard')
-				);
-
+				$plugin = new Articleguard($dispatcher, $config);
 				$plugin->setApplication(Factory::getApplication());
+
 				return $plugin;
 			}
 		);
