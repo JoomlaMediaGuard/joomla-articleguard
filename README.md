@@ -71,7 +71,6 @@ Open the **System - ArticleGuard** plugin settings to configure:
 ├── src/
 │   └── Extension/
 │       └── Articleguard.php
-├── articleguard.php
 ├── articleguard.xml
 ├── LICENSE
 ├── README.md
